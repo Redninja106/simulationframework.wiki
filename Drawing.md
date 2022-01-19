@@ -82,3 +82,6 @@ public override void OnRender(ICanvas canvas)
 }
 ```
 
+## Graphics Backends
+
+Currently, only the SkiaSharp backend is implemented, but there are plans for direct2d and possible some 3D APIs in the future.
