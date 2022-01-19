@@ -1,5 +1,3 @@
-# `ICanvas`
-
 ## Width
 ```cs
 float Width { get; }
