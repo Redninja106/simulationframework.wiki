@@ -1,4 +1,4 @@
 - Getting Started
 - How-To's
 - Class Reference
-  - Simulation
+  - [Simulation](https://github.com/Redninja106/simulationframework/wiki/Simulation)
