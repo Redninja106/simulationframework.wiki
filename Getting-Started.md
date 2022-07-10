@@ -1,5 +1,7 @@
 ## The Simulation
-Every simulation inherits from the `Simulation` class and overrides the `OnInitialize()` and `OnRender()` methods to add functionality. A blank simulation (that is, one that doesn't do anything) would look as such:
+Every simulation inherits from the `Simulation` class and overrides the `OnInitialize` and `OnRender` methods to add functionality.
+
+A blank simulation would be:
 ```cs
 using SimulationFramework;
 
