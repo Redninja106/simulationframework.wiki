@@ -19,7 +19,7 @@ public override void OnRender(ICanvas canvas)
 Recall that `OnRender()` is called once per frame, and that frames happen pretty frequently. So, if we redraw our rectangle in every frame, but offset it by a small amount, it should look like it's moving. Let's do it:
 
 ```cs
-// keeps track our rectangles X position;
+// keeps track our rectangle's x position;
 int x = 0;
 public override void OnRender(ICanvas canvas)
 {
