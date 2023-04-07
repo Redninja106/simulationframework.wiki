@@ -31,7 +31,7 @@ public override void OnRender(ICanvas canvas)
 }
 ```
 
-However, if you ran this now you'd find that the rectangle just grows. This is because we are not clearing the screen: each frame we are drawing over the old rectangle, just offset by a little distance.
+Running this now gives a moving rectangle! But it's not quite what we're looking for - the rectangle just grows horizontally. This is because we are not clearing the screen: each frame we are drawing over the last frame's rectangle, just offset by 5 pixels. We need to clear the screen before we do any drawing.
 
 To resolve this, we just add one call to `ICanvas.Clear(Color)` before we do all of our drawing:
 
