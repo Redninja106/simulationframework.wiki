@@ -1,3 +1,4 @@
+- [Home](https://github.com/Redninja106/simulationframework/wiki)
 - [Cheat Sheet](https://github.com/Redninja106/simulationframework/wiki/Cheat-Sheet)
 - [Getting Started](https://github.com/Redninja106/simulationframework/wiki/Getting-Started)
 - How To's
