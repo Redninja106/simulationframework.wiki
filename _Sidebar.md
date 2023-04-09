@@ -1,4 +1,6 @@
+- [Cheat Sheet](https://github.com/Redninja106/simulationframework/wiki/Cheat-Sheet)
 - [Getting Started](https://github.com/Redninja106/simulationframework/wiki/Getting-Started)
-- How-To's
-- Class Reference
-  - [Simulation](https://github.com/Redninja106/simulationframework/wiki/Simulation)
+- How To's
+  - [How To: Open A Window](https://github.com/Redninja106/simulationframework/wiki/How-To:-Open-a-Window)
+  - [How To: Draw To The Screen](https://github.com/Redninja106/simulationframework/wiki/How-To:-Draw-To-The-Screen)
+  - [How To: Get User Input](https://github.com/Redninja106/simulationframework/wiki/How-To:-Get-User-Input)
