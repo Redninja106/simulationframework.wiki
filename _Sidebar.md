@@ -1,6 +1,7 @@
 - [Home](https://github.com/Redninja106/simulationframework/wiki)
 - [Cheat Sheet](https://github.com/Redninja106/simulationframework/wiki/Cheat-Sheet)
 - [Getting Started](https://github.com/Redninja106/simulationframework/wiki/Getting-Started)
+- [Canvas Shaders](https://github.com/Redninja106/simulationframework/wiki/Canvas-Shaders)
 - How To's
   - [How To: Open A Window](https://github.com/Redninja106/simulationframework/wiki/How-To:-Open-a-Window)
   - [How To: Draw To The Screen](https://github.com/Redninja106/simulationframework/wiki/How-To:-Draw-To-The-Screen)
