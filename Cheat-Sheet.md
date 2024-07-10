@@ -27,6 +27,6 @@ This page provides a quick rundown of everything you need to know to use Simulat
 - `MathHelper`:
   - miscellaneous math utilities
 - `Polygon`:
- - polygon-related utilities like collision or triangulation
-- `MatrixBuilder`
- - provides a builder-pattern-like api for composing matrices
+  - polygon-related utilities like collision or triangulation
+- `MatrixBuilder`:
+  - provides a builder-pattern-like api for composing matrices
